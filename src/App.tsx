@@ -823,7 +823,7 @@ function TeamPanel() {
         <input className="input-field" placeholder="Full name" value={f.name} onChange={e => setF(v => ({ ...v, name: e.target.value }))} />
         <input className="input-field" placeholder="Email" value={f.email} onChange={e => setF(v => ({ ...v, email: e.target.value }))} />
         <select className="input-field" value={f.role} onChange={e => setF(v => ({ ...v, role: e.target.value }))}>
-          <option value="sales">Sales Rep (own records only)</option><option value="manager">Manager (whole team)</option><option value="admin">Administrator</option>
+          <option value="sales">Sales Rep (own records only)</option><option value="manager">Manager (whole team)</option><option value="admin">Administrator</option><option value="designer">senior Designer</option><option value="Video Editor">senior Video editor</option>
         </select>
         <input className="input-field" type="password" autoComplete="new-password" placeholder="Temporary password (12+ characters)" value={f.password} onChange={e => setF(v => ({ ...v, password: e.target.value }))} />
         {err && <div role="alert" style={{ fontSize: 12, color: "#f87171" }}>{err}</div>}
